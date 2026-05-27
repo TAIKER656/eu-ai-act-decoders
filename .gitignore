@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+
+# Playwright
+.playwright-mcp/
+node_modules/
+
+# macOS
+.DS_Store
+
+# Build artifacts (temporary HTML during render — output PNGs only ship)
+*.tmp.html
+
+# IDE
+.vscode/
+.idea/
+
+# Logs
+*.log
+
+# Secrets — never commit
+.env
+.env.*

@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><title>Slide 4 — Profile</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap');
+:root {
+  --bg-0: #06080f;
+  --emerald: #10b981;
+  --emerald-glow: rgba(16,185,129,0.4);
+  --amber: #f59e0b;
+  --amber-glow: rgba(245,158,11,0.4);
+  --text: #e8ecf5;
+  --text-mute: #9ba8c4;
+}
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html { width: 1080px; height: 1350px; overflow: hidden; }
+body {
+  width: 1080px;
+  height: 1350px;
+  font-family: 'Inter', sans-serif;
+  background-color: var(--bg-0);
+  color: var(--text);
+  position: relative;
+  overflow: hidden;
+}
+.grid-texture {
+  position: absolute;
+  inset: 0;
+  background-image:
+    linear-gradient(rgba(255,255,255,0.025) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(255,255,255,0.025) 1px, transparent 1px);
+  background-size: 56px 56px;
+  mask-image: radial-gradient(ellipse 80% 60% at 50% 30%, black 30%, transparent 80%);
+  -webkit-mask-image: radial-gradient(ellipse 80% 60% at 50% 30%, black 30%, transparent 80%);
+}
+.container { position: relative; height: 100%; padding: 80px; display: flex; flex-direction: column; z-index: 2; }
+.footer {
+  position: absolute; bottom: 50px; left: 80px; right: 80px;
+  display: flex; justify-content: space-between; align-items: flex-end;
+  font-size: 16px; color: var(--text-mute);
+}
+.footer .brand-name { font-weight: 700; color: var(--text); }
+.footer .accent { color: var(--emerald); text-shadow: 0 0 8px var(--emerald-glow); }
+.footer .slide-num { font-weight: 600; letter-spacing: 0.08em; }
+
+body { background-image: radial-gradient(ellipse 80% 50% at 20% 18%, rgba(16,185,129,0.18), transparent 60%), radial-gradient(ellipse 80% 50% at 80% 80%, rgba(245,158,11,0.15), transparent 60%); }
+.tag { display: inline-block; padding: 10px 22px; background: rgba(255,255,255,0.08); border: 1px solid rgba(255,255,255,0.2); border-radius: 999px; color: var(--text); font-size: 15px; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; width: fit-content; margin-bottom: 28px; }
+.title { font-size: 60px; font-weight: 800; line-height: 1.0; letter-spacing: -0.03em; color: var(--text); margin-bottom: 14px; }
+.subtitle { font-size: 24px; font-weight: 500; color: var(--text-mute); margin-bottom: 50px; }
+.row { margin-bottom: 32px; padding: 28px 32px; border-radius: 12px; position: relative; }
+.row.always { background: rgba(16,185,129,0.10); border: 1px solid rgba(16,185,129,0.4); box-shadow: 0 0 24px rgba(16,185,129,0.12); }
+.row.maybe { background: rgba(245,158,11,0.10); border: 1px solid rgba(245,158,11,0.4); box-shadow: 0 0 24px rgba(245,158,11,0.12); }
+.row.no { background: rgba(255,255,255,0.04); border: 1px solid rgba(255,255,255,0.12); }
+.row-label { font-size: 18px; font-weight: 800; letter-spacing: 0.08em; text-transform: uppercase; margin-bottom: 12px; }
+.row.always .row-label { color: var(--emerald); }
+.row.maybe .row-label { color: var(--amber); }
+.row.no .row-label { color: var(--text-mute); }
+.cluster-row { font-size: 30px; font-weight: 800; color: var(--text); letter-spacing: -0.02em; margin-bottom: 8px; }
+.row-detail { font-size: 17px; font-weight: 400; color: var(--text-mute); line-height: 1.4; }
+</style></head><body><div class="grid-texture"></div>
+<div class="container">
+  <div class="tag">Decoder Applied</div>
+  <h2 class="title">Deployer demand letter</h2>
+  <p class="subtitle">Mid-market B2B SaaS deployer requests from provider pre-contract.</p>
+  
+  <div class="row always">
+    <div class="row-label">&#x2713; Always demand</div>
+    <div class="cluster-row">§1 &middot; §2(a-h) &middot; §3 &middot; §7 &middot; §8</div>
+    <div class="row-detail">Baseline. Not deployable without these documents.</div>
+  </div>
+  <div class="row maybe">
+    <div class="row-label">~ Pre-deployment evidence</div>
+    <div class="cluster-row">§2(f) &middot; §2(g) &middot; §6 &middot; §9</div>
+    <div class="row-detail">Hot zones: changes log + test logs + lifecycle + monitoring plan.</div>
+  </div>
+  <div class="row no">
+    <div class="row-label">&times; Provider internal-only</div>
+    <div class="cluster-row">§4 &middot; §5</div>
+    <div class="row-detail">Performance metric rationale + Article 9 risk system &mdash; provider's compliance asset.</div>
+  </div>
+</div>
+<div class="footer">
+  <div><span class="brand-name">eucomply<span class="accent">hub</span></span> &middot; Issue #02 Decoder</div>
+  <div class="slide-num">04 / 05</div>
+</div></body></html>

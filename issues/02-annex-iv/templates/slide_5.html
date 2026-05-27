@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><title>Slide 5 — CTA</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap');
+:root {
+  --bg-0: #06080f;
+  --emerald: #10b981;
+  --emerald-glow: rgba(16,185,129,0.4);
+  --amber: #f59e0b;
+  --amber-glow: rgba(245,158,11,0.4);
+  --text: #e8ecf5;
+  --text-mute: #9ba8c4;
+}
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html { width: 1080px; height: 1350px; overflow: hidden; }
+body {
+  width: 1080px;
+  height: 1350px;
+  font-family: 'Inter', sans-serif;
+  background-color: var(--bg-0);
+  color: var(--text);
+  position: relative;
+  overflow: hidden;
+}
+.grid-texture {
+  position: absolute;
+  inset: 0;
+  background-image:
+    linear-gradient(rgba(255,255,255,0.025) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(255,255,255,0.025) 1px, transparent 1px);
+  background-size: 56px 56px;
+  mask-image: radial-gradient(ellipse 80% 60% at 50% 30%, black 30%, transparent 80%);
+  -webkit-mask-image: radial-gradient(ellipse 80% 60% at 50% 30%, black 30%, transparent 80%);
+}
+.container { position: relative; height: 100%; padding: 80px; display: flex; flex-direction: column; z-index: 2; }
+.footer {
+  position: absolute; bottom: 50px; left: 80px; right: 80px;
+  display: flex; justify-content: space-between; align-items: flex-end;
+  font-size: 16px; color: var(--text-mute);
+}
+.footer .brand-name { font-weight: 700; color: var(--text); }
+.footer .accent { color: var(--emerald); text-shadow: 0 0 8px var(--emerald-glow); }
+.footer .slide-num { font-weight: 600; letter-spacing: 0.08em; }
+
+body { background-image: radial-gradient(ellipse 100% 70% at 50% 30%, rgba(16,185,129,0.30), transparent 60%), radial-gradient(ellipse 60% 40% at 50% 95%, rgba(245,158,11,0.20), transparent 60%); }
+.container { align-items: center; justify-content: center; text-align: center; }
+.logo { width: 110px; height: 110px; margin-bottom: 40px; filter: drop-shadow(0 0 24px var(--emerald-glow)); }
+.title { font-size: 90px; font-weight: 900; line-height: 1.0; letter-spacing: -0.04em; margin-bottom: 30px; }
+.title .gradient { background: linear-gradient(135deg, var(--emerald) 0%, #34d399 35%, var(--amber) 100%); -webkit-background-clip: text; background-clip: text; -webkit-text-fill-color: transparent; filter: drop-shadow(0 0 30px rgba(16,185,129,0.4)); }
+.subtitle { font-size: 28px; font-weight: 500; line-height: 1.5; color: var(--text-mute); margin-bottom: 60px; max-width: 720px; }
+.divider { width: 120px; height: 4px; background: linear-gradient(90deg, var(--emerald), var(--amber)); border-radius: 2px; margin: 16px 0 48px; }
+.url-line { font-size: 32px; font-weight: 700; color: var(--text); letter-spacing: -0.01em; }
+.url-line .accent { color: var(--emerald); text-shadow: 0 0 16px var(--emerald-glow); }
+.footer-meta { position: absolute; bottom: 60px; left: 80px; right: 80px; text-align: center; font-size: 16px; color: var(--text-mute); }
+</style></head><body><div class="grid-texture"></div>
+<div class="container">
+  <svg class="logo" viewBox="0 0 48 48" xmlns="http://www.w3.org/2000/svg">
+    <defs><linearGradient id="logoGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#10b981"/><stop offset="100%" stop-color="#f59e0b"/>
+    </linearGradient></defs>
+    <path d="M24 4L8 10v14c0 9.5 7 18.5 16 20 9-1.5 16-10.5 16-20V10L24 4z" fill="url(#logoGrad)"/>
+    <path d="M16 24l5 5 11-11" stroke="white" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+  </svg>
+  <h2 class="title">Save<br><span class="gradient">+ share.</span></h2>
+  <div class="divider"></div>
+  <p class="subtitle">If this maps to a procurement conversation your team is having &mdash; share it. The demand letter is the audit-time game-changer.</p>
+  <div class="url-line">eucomply<span class="accent">hub</span>.com</div>
+</div>
+<div class="footer-meta">Issue 02 of EU AI Act Decoder Series &middot; eucomplyhub &middot; 05 / 05</div>
+</body></html>

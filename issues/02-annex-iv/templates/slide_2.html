@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><title>Slide 2 — Cluster A</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap');
+:root {
+  --bg-0: #06080f;
+  --emerald: #10b981;
+  --emerald-glow: rgba(16,185,129,0.4);
+  --amber: #f59e0b;
+  --amber-glow: rgba(245,158,11,0.4);
+  --text: #e8ecf5;
+  --text-mute: #9ba8c4;
+}
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html { width: 1080px; height: 1350px; overflow: hidden; }
+body {
+  width: 1080px;
+  height: 1350px;
+  font-family: 'Inter', sans-serif;
+  background-color: var(--bg-0);
+  color: var(--text);
+  position: relative;
+  overflow: hidden;
+}
+.grid-texture {
+  position: absolute;
+  inset: 0;
+  background-image:
+    linear-gradient(rgba(255,255,255,0.025) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(255,255,255,0.025) 1px, transparent 1px);
+  background-size: 56px 56px;
+  mask-image: radial-gradient(ellipse 80% 60% at 50% 30%, black 30%, transparent 80%);
+  -webkit-mask-image: radial-gradient(ellipse 80% 60% at 50% 30%, black 30%, transparent 80%);
+}
+.container { position: relative; height: 100%; padding: 80px; display: flex; flex-direction: column; z-index: 2; }
+.footer {
+  position: absolute; bottom: 50px; left: 80px; right: 80px;
+  display: flex; justify-content: space-between; align-items: flex-end;
+  font-size: 16px; color: var(--text-mute);
+}
+.footer .brand-name { font-weight: 700; color: var(--text); }
+.footer .accent { color: var(--emerald); text-shadow: 0 0 8px var(--emerald-glow); }
+.footer .slide-num { font-weight: 600; letter-spacing: 0.08em; }
+
+body { background-image: radial-gradient(ellipse 100% 60% at 30% 15%, rgba(16,185,129,0.28), transparent 60%), radial-gradient(ellipse 60% 40% at 88% 90%, rgba(245,158,11,0.10), transparent 60%); }
+.tag { display: inline-block; padding: 10px 22px; background: rgba(16,185,129,0.18); border: 1px solid rgba(16,185,129,0.6); border-radius: 999px; color: var(--emerald); font-size: 16px; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; width: fit-content; margin-bottom: 24px; }
+.title { font-size: 70px; font-weight: 800; line-height: 1.05; letter-spacing: -0.03em; margin-bottom: 18px; }
+.title .gradient { background: linear-gradient(135deg, var(--emerald) 0%, #34d399 100%); -webkit-background-clip: text; background-clip: text; -webkit-text-fill-color: transparent; }
+.subtitle { font-size: 26px; font-weight: 500; color: var(--text-mute); margin-bottom: 36px; line-height: 1.4; }
+.cluster-list { display: flex; flex-direction: column; gap: 13px; flex: 1; }
+.item { display: flex; gap: 22px; align-items: flex-start; padding: 18px 24px; background: rgba(16,185,129,0.06); border-left: 4px solid var(--emerald); border-radius: 8px; box-shadow: -2px 0 16px -10px var(--emerald-glow); }
+.item-num { font-size: 32px; font-weight: 900; color: var(--emerald); min-width: 100px; letter-spacing: -0.03em; text-shadow: 0 0 12px rgba(16,185,129,0.4); }
+.item-text { flex: 1; padding-top: 6px; }
+.item-text .label { font-size: 22px; font-weight: 700; color: var(--text); margin-bottom: 3px; }
+.item-text .desc { font-size: 16px; font-weight: 400; color: var(--text-mute); line-height: 1.35; }
+</style></head><body><div class="grid-texture"></div>
+<div class="container">
+  <div class="tag">Cluster A · Mandatory</div>
+  <h2 class="title"><span class="gradient">All 9.</span></h2>
+  <p class="subtitle">Every <strong>high-risk AI</strong> provider produces these. No exceptions.</p>
+  <div class="cluster-list">
+  <div class="item">
+    <div class="item-num">§1</div>
+    <div class="item-text">
+      <div class="label">System description + purpose</div>
+      <div class="desc">Provider name, version, deployment scope, hardware/software dependencies.</div>
+    </div>
+  </div>
+  <div class="item">
+    <div class="item-num">§2</div>
+    <div class="item-text">
+      <div class="label">Development methodology (a-h)</div>
+      <div class="desc">8 subsections: methods, design, architecture, data, oversight, changes, validation, cyber.</div>
+    </div>
+  </div>
+  <div class="item">
+    <div class="item-num">§3</div>
+    <div class="item-text">
+      <div class="label">Monitoring + control</div>
+      <div class="desc">Capabilities, limitations, foreseeable risks, oversight measures, input specs.</div>
+    </div>
+  </div>
+  <div class="item">
+    <div class="item-num">§4</div>
+    <div class="item-text">
+      <div class="label">Performance metric appropriateness</div>
+      <div class="desc">Why chosen metrics fit the specific AI system.</div>
+    </div>
+  </div>
+  <div class="item">
+    <div class="item-num">§5</div>
+    <div class="item-text">
+      <div class="label">Risk management (per Art. 9)</div>
+      <div class="desc">5-step lifecycle risk process detailed.</div>
+    </div>
+  </div>
+  <div class="item">
+    <div class="item-num">§7</div>
+    <div class="item-text">
+      <div class="label">Standards applied</div>
+      <div class="desc">Harmonised standards (ISO 42001, NIST AI RMF) OR custom solution rationale.</div>
+    </div>
+  </div></div>
+</div>
+<div class="footer">
+  <div><span class="brand-name">eucomply<span class="accent">hub</span></span> &middot; Issue #02 Decoder</div>
+  <div class="slide-num">02 / 05</div>
+</div></body></html>
