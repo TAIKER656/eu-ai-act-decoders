@@ -51,7 +51,7 @@ Claim: "9 sections. What you demand from your provider — before signing."
 | §8 | EU Declaration of Conformity | "A copy of the EU declaration of conformity referred to in Article 47" — 10-year retention per Article 47(3) |
 | §9 | Post-market monitoring | "A detailed description of the system in place to evaluate the AI system performance in the post-market phase" + monitoring plan per Article 72(3) |
 
-Plus mama: peer-architect anchor — Hlias Staurou's "verified envelope" thesis maps directly to §2(f) + §2(g) + §6 (provenance documentation chain).
+Plus mama: peer-architect anchor — Hlias Staurou's "verified envelope" thesis maps directly to §2(f) + §2(g) + §6 (verifiable provenance chain). Per Hlias review Cz 28.05: "verifiable provenance chain" not "documentation chain" — the latter reads against his "verifiable evidence over documentation" framing.
 
 ---
 
@@ -79,6 +79,10 @@ No factual claims. Brand + call-to-action only.
 - 27.05.2026 01:05 CEST: §2 subsections (a-h) verified — 8 subsections confirmed
 - 27.05.2026 01:05 CEST: §2(f) + §2(g) + §6 verbatim quotes captured
 - 27.05.2026 01:18 CEST: Bilingual leak fix applied to Slide 4 ("NIE deployable bez" → "Not deployable without these documents")
+- 28.05.2026 07:50 CEST: Merit re-audit pre-publish (Lex + sushegaad) — 2 Slide-2 errors caught + fixed:
+  - §5 "5-step lifecycle risk process" → "4 steps per Art. 9(2)(a)-(d): identify, evaluate, monitor, mitigate" (EUR-Lex Art. 9(2) enumerates 4 lettered steps, NOT 5)
+  - §7 "(ISO 42001, NIST AI RMF)" labeled as harmonised standards → corrected. Harmonised standards = references published in OJEU per Reg (EU) 1025/2012 (Art. 40). ISO/IEC 42001 + NIST AI RMF are NOT harmonised standards; they may count as "other relevant standards" only where no harmonised standard applies.
+  - LinkedIn post body was CLEAN on both (no "5-step" / no ISO-NIST-as-harmonised claim).
 
 ---
 
