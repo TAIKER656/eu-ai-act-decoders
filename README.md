@@ -69,7 +69,7 @@ Work in progress shaped in dialogue with:
 
 - **Adefila Adeyinka** (PolicyGuard AI) — *"two ends of the evidence chain"*
 - **Hlias Staurou** (NOUS) — *"verified envelope / two halves of the same audit trail"*
-- **Naimat ullah** (Velos) — eBPF kernel-level enforcement layer
+- **Naimat ullah** (Velos) — *"compliance theater vs operational truth"*
 - **Yaseen** (ARCS) — runtime rules engine
 
 If you're building in this space and want to exchange notes, open an issue or reach out directly.
